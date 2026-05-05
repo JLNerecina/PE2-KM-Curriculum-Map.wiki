@@ -16,10 +16,6 @@ This log tracks the specific contributions of each team member based on merged P
 
 ##  Detailed Contribution Breakdown
 
-### **QA & Documentation (@BaiSakinaAbad)**
-* **Testing Infrastructure:** Developed and maintained the documentation guide for QA processes ([#10](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/10)).
-* **Validation:** Conducted comprehensive testing for Sprint 1 and Sprint 2, ensuring feature stability before release ([#43](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/43), [#66](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/66), [#68](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/68)).
-
 ### **Development & Technical Execution (@fausturnacht)**
 * **Infrastructure:** Established the project scaffold and solved critical deployment blockers ([#14](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/14), [#85](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/85)).
 * **Features:** Built the Audit Trail, Faculty Program management, and Curriculum tracking logic ([#37](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/37), [#40](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/40), [#41](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/41)).
@@ -36,3 +32,7 @@ This log tracks the specific contributions of each team member based on merged P
 ### **Project Management (@JLNerecina)**
 * **Governance:** Established the `CONTRIBUTING.md` standards and branching strategy ([#13](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/13)).
 * **Maintenance:** Managed the transition from Dev to Main for the V1.0.0 release and cleaned up project directories for deployment ([#82](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/82), [#84](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/84)).
+
+### **QA & Documentation (@BaiSakinaAbad)**
+* **Testing Infrastructure:** Developed and maintained the documentation guide for QA processes ([#10](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/10)).
+* **Validation:** Conducted comprehensive testing for Sprint 1 and Sprint 2, ensuring feature stability before release ([#43](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/43), [#66](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/66), [#68](https://github.com/JLNerecina/PE2-KM-Syllabus-Curriculum-Map/pull/68)).
