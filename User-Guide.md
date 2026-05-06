@@ -31,10 +31,10 @@ Once logged in, you will land on the **Curriculum Tracker Dashboard**.
 The Map allows you to see the "flow" of your subjects across semesters.
 
 1.  **Select Year/Semester:** Use the buttons to switch between Year 1 to Year 4 (You can Edit term by clicking "Edit Term".
-<img width="1896" height="365" alt="image" src="https://github.com/user-attachments/assets/dbbfd4e4-ad43-4184-9239-63d73b65c998" />
+<img alt="image" src="https://github.com/user-attachments/assets/dbbfd4e4-ad43-4184-9239-63d73b65c998" />
 
 2.  **Course Cards:** Each card displays the Subject Code, Description, and Units.
-3.  **Prerequisite Lines:** Subjects with Prerequisite can't be checked (Knowledge flow).
+3.  **Prerequisite Notes:** Subjects with Prerequisite can't be checked (Knowledge flow).
 
 ---
 
@@ -46,6 +46,7 @@ This feature allows students to manage their academic journey.
 3.  **Handling Prerequisites:** * If you haven't finished the prerequisite for a subject, the system will **lock** that course.
     * You will see a **"Prerequisites not done"** badge.
 <img alt="image" src="https://github.com/user-attachments/assets/ee3f5ce1-b824-4b10-b4a9-3c223419de03" />
+<img alt="image" src="https://github.com/user-attachments/assets/164bb4e7-2726-43fc-9e2b-9f91b62b9a54" />
 ---
 
 ## 5. Troubleshooting Common Issues
